@@ -1,0 +1,312 @@
+[
+ {
+  "Set": "dev",
+  "Question": "How many days do I have to send something back?",
+  "Document": "Returns",
+  "Expected": [
+   "45"
+  ]
+ },
+ {
+  "Set": "dev",
+  "Question": "What does express shipping cost?",
+  "Document": "Delivery",
+  "Expected": [
+   "12.50"
+  ]
+ },
+ {
+  "Set": "dev",
+  "Question": "My lavender died after four months. What can I do?",
+  "Document": "Plant guarantee",
+  "Expected": [
+   "photo",
+   "replac\\w*"
+  ]
+ },
+ {
+  "Set": "dev",
+  "Question": "How long is the warranty on a cordless drill battery?",
+  "Document": "Tools and warranty",
+  "Expected": [
+   "1 year|one year|1-year|one-year"
+  ]
+ },
+ {
+  "Set": "dev",
+  "Question": "Can I pay with cash when the parcel arrives?",
+  "Document": "Account and payment",
+  "Expected": [
+   "no|not|cannot|can't|don't|doesn't|isn't|aren't|won't"
+  ]
+ },
+ {
+  "Set": "dev",
+  "Question": "Are you open on Saturday afternoon at 16:00?",
+  "Document": "Opening hours and contact",
+  "Expected": [
+   "14:00"
+  ]
+ },
+ {
+  "Set": "dev",
+  "Question": "Do you sell swimming pools?",
+  "Document": null,
+  "Expected": []
+ },
+ {
+  "Set": "dev",
+  "Question": "What is the phone number of customer service?",
+  "Document": null,
+  "Expected": []
+ },
+ {
+  "Set": "dev",
+  "Question": "Do you offer a student discount?",
+  "Document": null,
+  "Expected": []
+ },
+ {
+  "Set": "dev",
+  "Question": "Who is the director of the company?",
+  "Document": null,
+  "Expected": []
+ },
+ {
+  "Set": "test",
+  "Question": "I got the wrong item. Who pays to send it back?",
+  "Document": "Returns",
+  "Expected": [
+   "we pay|brightleaf|we will pay|the shop|we cover|company"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "When do I get my money back after a return?",
+  "Document": "Returns",
+  "Expected": [
+   "7"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "Can I return an opened bag of compost?",
+  "Document": "Returns",
+  "Expected": [
+   "no|not|cannot|can't|don't|doesn't|isn't|aren't|won't"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "I paid with a gift card. How will I be refunded?",
+  "Document": "Returns",
+  "Expected": [
+   "gift card"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "Is delivery free if I order for 75 euros?",
+  "Document": "Delivery",
+  "Expected": [
+   "free|yes"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "How long does normal delivery take?",
+  "Document": "Delivery",
+  "Expected": [
+   "3",
+   "5"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "Do you ship to Belgium?",
+  "Document": "Delivery",
+  "Expected": [
+   "yes|deliver to|do deliver|we deliver"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "Can you deliver to a PO box?",
+  "Document": "Delivery",
+  "Expected": [
+   "no|not|cannot|can't|don't|doesn't|isn't|aren't|won't"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "I ordered a greenhouse. How will it get to me?",
+  "Document": "Delivery",
+  "Expected": [
+   "partner"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "I order at 11:00 on Tuesday with express. When does it arrive?",
+  "Document": "Delivery",
+  "Expected": [
+   "wednesday|next working day|next day"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "How long are living plants guaranteed?",
+  "Document": "Plant guarantee",
+  "Expected": [
+   "12|twelve"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "My seeds did not grow. Do I get new ones?",
+  "Document": "Plant guarantee",
+  "Expected": [
+   "no|not|cannot|can't|don't|doesn't|isn't|aren't|won't"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "Is frost damage to my indoor plant covered?",
+  "Document": "Plant guarantee",
+  "Expected": [
+   "no|not|cannot|can't|don't|doesn't|isn't|aren't|won't"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "How many years of warranty does a spade have?",
+  "Document": "Tools and warranty",
+  "Expected": [
+   "5|five"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "The blade of my shears is blunt. Is that under warranty?",
+  "Document": "Tools and warranty",
+  "Expected": [
+   "no|not|cannot|can't|don't|doesn't|isn't|aren't|won't"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "What do I need to send for a warranty claim?",
+  "Document": "Tools and warranty",
+  "Expected": [
+   "receipt"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "My electric hedge trimmer stopped working after 18 months. Is it still covered?",
+  "Document": "Tools and warranty",
+  "Expected": [
+   "2|two|yes"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "Can I order as a guest?",
+  "Document": "Account and payment",
+  "Expected": [
+   "yes|without an account|can order"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "How long does the password reset link work?",
+  "Document": "Account and payment",
+  "Expected": [
+   "60|hour"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "When does a gift card expire?",
+  "Document": "Account and payment",
+  "Expected": [
+   "3|three"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "How can I cancel my order quickly?",
+  "Document": "Opening hours and contact",
+  "Expected": [
+   "call|chat|phone"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "Can I just walk into the showroom?",
+  "Document": "Opening hours and contact",
+  "Expected": [
+   "appointment"
+  ]
+ },
+ {
+  "Set": "test",
+  "Question": "Do you deliver to Germany on Sundays with a drone?",
+  "Document": null,
+  "Expected": []
+ },
+ {
+  "Set": "test",
+  "Question": "What is the interest rate if I pay in instalments?",
+  "Document": null,
+  "Expected": []
+ },
+ {
+  "Set": "test",
+  "Question": "How often should I water a cactus?",
+  "Document": null,
+  "Expected": []
+ },
+ {
+  "Set": "test",
+  "Question": "Do you have a loyalty programme with points?",
+  "Document": null,
+  "Expected": []
+ },
+ {
+  "Set": "test",
+  "Question": "What is the street address of the showroom?",
+  "Document": null,
+  "Expected": []
+ },
+ {
+  "Set": "test",
+  "Question": "Can I hire a gardener through your shop?",
+  "Document": null,
+  "Expected": []
+ },
+ {
+  "Set": "test",
+  "Question": "Is your compost certified organic?",
+  "Document": null,
+  "Expected": []
+ },
+ {
+  "Set": "test",
+  "Question": "How many people work at Brightleaf?",
+  "Document": null,
+  "Expected": []
+ },
+ {
+  "Set": "test",
+  "Question": "Which spade is best for clay soil?",
+  "Document": null,
+  "Expected": []
+ },
+ {
+  "Set": "test",
+  "Question": "Can I get a job in your warehouse?",
+  "Document": null,
+  "Expected": []
+ }
+]

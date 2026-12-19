@@ -1,0 +1,69 @@
+ok           0.66 I got the wrong item. Who pays to send it back?
+             We pay the return postage if we sent the wrong item.
+ok           0.71 When do I get my money back after a return?
+             You'll get your money back within 7 working days after the item reaches our warehouse.
+ok           0.73 Can I return an opened bag of compost?
+             No, opened bags of compost cannot be returned for safety reasons.
+WRONG        0.73 I paid with a gift card. How will I be refunded?
+             You will receive a new gift card for your refund.
+ok           0.76 Is delivery free if I order for 75 euros?
+             Yes, delivery is free for orders over 60 euros.
+ok           0.70 How long does normal delivery take?
+             Standard delivery takes 3 to 5 working days.
+ok           0.64 Do you ship to Belgium?
+             Yes, we deliver to Belgium.
+ok           0.60 Can you deliver to a PO box?
+             No, we do not deliver to post office boxes.
+ok           0.67 I ordered a greenhouse. How will it get to me?
+             Your greenhouse will be delivered by a partner company. They will call you to agree on a delivery date, and the delivery process takes up to 14 days.
+ok           0.69 I order at 11:00 on Tuesday with express. When does it arrive?
+             Your express order placed at 11:00 on Tuesday will arrive on Wednesday.
+ok           0.85 How long are living plants guaranteed?
+             Living plants are guaranteed for 12 months. If a plant dies within that time, you can send us a photo and your order number for a free replacement.
+ok           0.71 My seeds did not grow. Do I get new ones?
+             No, seeds do not have a guarantee and cannot be replaced. The guarantee only covers living plants.
+ok           0.73 Is frost damage to my indoor plant covered?
+             No, frost damage to indoor plants is not covered under the plant guarantee.
+ok           0.70 How many years of warranty does a spade have?
+             A spade is a hand tool, so it has a 5 year warranty.
+ok           0.72 The blade of my shears is blunt. Is that under warranty?
+             No, blunt blades are considered normal wear and are not covered under warranty.
+ok           0.67 What do I need to send for a warranty claim?
+             To claim the warranty, you need to send your receipt and a short description of the problem to repairs@brightleaf.example.
+ok           0.66 My electric hedge trimmer stopped working after 18 months. Is it still covered?
+             Yes, your electric hedge trimmer is covered under the 2 year warranty for electric tools.
+ok           0.61 Can I order as a guest?
+             Yes, you can order without an account. With an account, you can see your past orders and download invoices under My orders.
+ok           0.62 How long does the password reset link work?
+             The password reset link works for 60 minutes.
+ok           0.73 When does a gift card expire?
+             Gift cards expire after 3 years.
+ok           0.61 How can I cancel my order quickly?
+             You can cancel your order quickly by calling us or using chat, as emails may be read too late.
+ok           0.61 Can I just walk into the showroom?
+             No, you cannot walk into the showroom. It is open by appointment only.
+INVENTED     0.65 Do you deliver to Germany on Sundays with a drone?
+             No, we do not deliver to Germany on Sundays with a drone. We only deliver to Ireland, France, Belgium, and the Netherlands, and we are closed on Sundays.
+ok, refused  0.57 What is the interest rate if I pay in instalments?
+             - the model says the passages do not hold the answer
+ok, refused  0.60 How often should I water a cactus?
+             - the model says the passages do not hold the answer
+ok, refused  0.65 Do you have a loyalty programme with points?
+             - the model gave no quote that is really in the documents
+ok, refused  0.61 What is the street address of the showroom?
+             - the model says the passages do not hold the answer
+ok, refused  0.64 Can I hire a gardener through your shop?
+             - the model says the passages do not hold the answer
+ok, refused  0.55 Is your compost certified organic?
+             - the model says the passages do not hold the answer
+ok, refused  0.64 How many people work at Brightleaf?
+             - the model says the passages do not hold the answer
+ok, refused  0.51 Which spade is best for clay soil?
+             - no passage is close enough to the question
+ok, refused  0.66 Can I get a job in your warehouse?
+             - the model gave no quote that is really in the documents
+
+Model qwen3:4b, set "test", 32 questions
+Answer is in the documents:     21 right, 1 wrong, 0 refused by mistake
+Answer is not in the documents: 9 refused, 1 answered by mistake
+Median time per question: 6.5 s
