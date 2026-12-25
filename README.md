@@ -65,3 +65,7 @@ To use a hosted model, set `Ai:Provider` to `openai`, set `Ai:Endpoint`, `Ai:Cha
 - There is no sign-in. Put both endpoints behind your own authentication, `/documents` above all.
 - A search compares the question with every passage. That is fine for thousands of passages; use a vector index for far more.
 - Choose `MinScore` again when you change the embedding model.
+
+## The version for a website
+
+This repository is the free core. The [Support Assistant Kit](https://aiconcepts2.gumroad.com/l/xbynqa) ($19, full C# source) adds a chat widget (one line of HTML), PDF, TXT and Markdown upload, an admin key, a rate limit per visitor, a list of the questions nobody could answer, and a setup guide.
